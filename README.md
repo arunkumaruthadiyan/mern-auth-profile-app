@@ -51,8 +51,8 @@ Install Node.js 20.19+ or 22.12+ to run the Vite 8 frontend.
 Clone the repository, then create local environment files from the examples:
 
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/arunkumaruthadiyan/mern-auth-profile-app.git
+cd mern-auth-profile-app
 ```
 
 Copy `backend/.env.example` to `backend/.env` and `frontend/.env.example` to `frontend/.env`. Set `MONGO_URI` and replace `JWT_SECRET` with a long, private random value in `backend/.env`. The sample values are for local development only.
